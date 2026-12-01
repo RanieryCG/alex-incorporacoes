@@ -1,0 +1,7 @@
+# Configuração local do Claude Code / preview
+.claude/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
